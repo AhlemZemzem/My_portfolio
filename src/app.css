@@ -1,0 +1,38 @@
+.my-image {
+  width: 22%; /* prend toute la largeur dispo */
+  max-width: 25px; /* taille max */
+  height: auto; /* garde les proportions */
+  border-radius: 12px; /* coins arrondis */
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  margin: 0 auto; /* centrer l’image */
+}
+
+.my-image:hover {
+  transform: scale(1.05); /* zoom léger */
+  box-shadow: 0 8px 20px rgba(204, 204, 204, 0.512);
+}
+
+/* 📱 Mobile */
+@media (max-width: 640px) {
+  .my-image {
+    max-width: 180px; /* image plus petite sur petits écrans */
+    margin: 1px; /* centrer l’image */
+  }
+  .photo {
+    max-width: 350px; /* prend toute la largeur dispo */
+    max-height: 350px; /* taille max */
+  }
+}
+
+/* 💻 Desktop large */
+@media (min-width: 1024px) {
+  .my-image {
+    max-width: 300px; /* image un peu plus grande sur grand écran */
+  }
+}
+.photo {
+  width: 500px; /* prend toute la largeur dispo */
+  height: 500px; /* taille max */
+}
